@@ -1,0 +1,36 @@
+# Run with: npm run demo   (capacity 2, prerequisite CS101)
+learner ana CS101
+learner ben CS101
+learner cho
+learner dev CS101
+learner eli CS101
+
+# Two seats, then a FIFO waitlist
+enroll ana
+enroll ben
+enroll cho
+enroll dev
+enroll eli
+status
+
+# Rejected requests change nothing
+enroll ana
+enroll cho
+enroll ghost
+drop ghost
+status
+
+# cho is first but lacks CS101, so dev is promoted and cho keeps the first place
+drop ana
+drop ana
+status
+
+# The promoted learner drops, so the next eligible learner is promoted
+drop dev
+status
+
+# No eligible learner is waiting, so the seat stays free until cho qualifies
+drop ben
+status
+complete cho CS101
+status

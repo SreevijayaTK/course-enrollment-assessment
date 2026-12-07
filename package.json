@@ -1,0 +1,15 @@
+{
+  "name": "course-enrollment",
+  "version": "1.0.0",
+  "description": "Course enrollment with capacity, prerequisites, drops and a FIFO waitlist",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "demo": "node src/cli.js --capacity 2 --prereqs CS101 --script demo.txt",
+    "test": "node --test"
+  }
+}
